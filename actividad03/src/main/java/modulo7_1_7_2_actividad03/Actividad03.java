@@ -1,3 +1,4 @@
+
 package modulo7_1_7_2_actividad03;
 
 public class Actividad03 {
@@ -10,7 +11,10 @@ public class Actividad03 {
     }
 
     public static void main(String[] args) {
-        deposit(1000);
-        System.out.println("Saldo: " + balance);
+        CheckingAccount account = new CheckingAccount();
+
+        account.deposit(1000);
+
+        System.out.println("Saldo: " + account.balance);
     }
 }
